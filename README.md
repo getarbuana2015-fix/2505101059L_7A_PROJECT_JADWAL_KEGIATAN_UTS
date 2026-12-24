@@ -47,7 +47,8 @@ Aplikasi yang dibuat adalah **Jadwal Kegiatan Harian**, yaitu aplikasi mobile be
 
 1. *Clone* atau unduh repository ini ke komputer lokal:
    ```bash
-   git clone https://github.com
+   git clone https://github.com](https://github.com/getarbuana2015-fix/2505101059L_7A_PROJECT_JADWAL_KEGIATAN_UTS/blob/main/README.md
+   
 ## Screenshot Hasil Implementasi
 
 1. **Halaman Utama (Daftar Jadwal Kegiatan):**
@@ -62,7 +63,7 @@ Aplikasi yang dibuat adalah **Jadwal Kegiatan Harian**, yaitu aplikasi mobile be
 ## File APK
 
 File instalasi aplikasi Android (`JadwalKegiatanApp.apk`) tersedia dan dapat diunduh langsung pada bagian **Releases** di repository GitHub ini:
-- Tautan APK: https://github.com
+- Tautan APK: https://github.com/getarbuana2015-fix/2505101059L_7A_PROJECT_JADWAL_KEGIATAN_UTS/blob/main/README.md
 
 ## Referensi
 
