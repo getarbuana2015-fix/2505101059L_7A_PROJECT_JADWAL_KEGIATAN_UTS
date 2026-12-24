@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="#0F766E"
+    android:padding="28dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="⏰ WAKTUNYA KEGIATAN"
+        android:textColor="#CCFBF1"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:letterSpacing="0.1" />
+
+    <TextView
+        android:id="@+id/tvJamAlarm"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="07:00"
+        android:textColor="#FFFFFF"
+        android:textSize="56sp"
+        android:textStyle="bold"
+        android:layout_marginTop="12dp" />
+
+    <TextView
+        android:id="@+id/tvJudulAlarm"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Nama Kegiatan"
+        android:textColor="#FFFFFF"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textAlignment="center"
+        android:layout_marginTop="24dp" />
+
+    <TextView
+        android:id="@+id/tvCatatanAlarm"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Catatan kegiatan akan tampil di sini"
+        android:textColor="#E2E8F0"
+        android:textSize="16sp"
+        android:textAlignment="center"
+        android:layout_marginTop="8dp" />
+
+    <Button
+        android:id="@+id/btnMatikanAlarm"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="MATIKAN ALARM"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:backgroundTint="#DC2626"
+        android:textColor="#FFFFFF"
+        android:layout_marginTop="48dp" />
+
+</LinearLayout>
