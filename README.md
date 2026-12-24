@@ -48,3 +48,25 @@ Aplikasi yang dibuat adalah **Jadwal Kegiatan Harian**, yaitu aplikasi mobile be
 1. *Clone* atau unduh repository ini ke komputer lokal:
    ```bash
    git clone https://github.com
+## Screenshot Hasil Implementasi
+
+1. **Halaman Utama (Daftar Jadwal Kegiatan):**
+   ![Halaman Utama](uts/screenshots/halaman-utama.png)
+
+2. **Halaman Kedua (Form Input Tanggal & Jam Alarm):**
+   ![Halaman Kedua](uts/screenshots/halaman-kedua.png)
+
+3. **Hasil Implementasi (Dialog Edit & Layar Alarm Aktif):**
+   ![Hasil Implementasi](uts/screenshots/hasil-implementasi.png)
+
+## File APK
+
+File instalasi aplikasi Android (`JadwalKegiatanApp.apk`) tersedia dan dapat diunduh langsung pada bagian **Releases** di repository GitHub ini:
+- Tautan APK: https://github.com
+
+## Referensi
+
+- Dokumentasi Resmi Android Developers – *Schedule Alarms (`AlarmManager`)*: https://android.com
+- Dokumentasi Resmi Android Developers – *Save Data Using SQLite*: https://android.com
+- Dokumentasi Resmi Android Developers – *Create Dynamic Lists with RecyclerView*: https://android.com
+-
