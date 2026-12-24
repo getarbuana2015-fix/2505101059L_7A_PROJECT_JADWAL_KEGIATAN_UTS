@@ -5,8 +5,8 @@
 - Nama: -Getar Buana Amukti -Panji Tri Wahyu Utomo
 - NIM: -2505101059L -2505101078L
 - Kelas: 7A
-- Program Studi: [Program Studi]
-- Mata Kuliah: Pemrograman Mobile
+- Program Studi: Teknik Informatika
+- Mata Kuliah: Pemrograman Bergerak
 - Tahun Akademik: 2026/2027
 
 ## Deskripsi
