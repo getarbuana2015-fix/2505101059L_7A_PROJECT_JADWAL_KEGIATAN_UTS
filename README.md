@@ -2,8 +2,8 @@
 
 ## Identitas Mahasiswa
 
-- Nama: [Nama Lengkap]
-- NIM: 2505101059L
+- Nama: -Getar Buana Amukti -Panji Tri Wahyu Utomo
+- NIM: -2505101059L -2505101078L
 - Kelas: 7A
 - Program Studi: [Program Studi]
 - Mata Kuliah: Pemrograman Mobile
