@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F3F4F6">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <!-- Header Hijau -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#0F766E"
+            android:orientation="vertical"
+            android:paddingTop="36dp"
+            android:paddingBottom="20dp"
+            android:paddingHorizontal="20dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Jadwal Kegiatan Harian"
+                android:textColor="#FFFFFF"
+                android:textSize="22sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvJumlah"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0 kegiatan terjadwal"
+                android:textColor="#CCFBF1"
+                android:textSize="14sp"
+                android:layout_marginTop="4dp" />
+        </LinearLayout>
+
+        <!-- Form Input (Menggunakan LinearLayout biasa agar ringan & anti-crash) -->
+        <LinearLayout
+            android:id="@+id/layoutFormInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="16dp"
+            android:background="#FFFFFF"
+            android:elevation="4dp"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <EditText
+                android:id="@+id/etJudul"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Nama Kegiatan (misal: Olahraga Pagi)"
+                android:textColor="#000000"
+                android:textColorHint="#64748B"
+                android:inputType="textCapSentences"
+                android:background="@android:drawable/edit_text"
+                android:padding="10dp" />
+
+            <EditText
+                android:id="@+id/etCatatan"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Catatan singkat (opsional)"
+                android:textColor="#000000"
+                android:textColorHint="#64748B"
+                android:inputType="textCapSentences"
+                android:background="@android:drawable/edit_text"
+                android:padding="10dp"
+                android:layout_marginTop="8dp" />
+
+            <Button
+                android:id="@+id/btnPilihTanggal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="📅 Pilih Tanggal: Hari Ini"
+                android:backgroundTint="#E2E8F0"
+                android:textColor="#0F172A"
+                android:layout_marginTop="8dp" />
+
+            <Button
+                android:id="@+id/btnPilihJam"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="⏰ Pilih Jam: 07:00"
+                android:backgroundTint="#DDD6FE"
+                android:textColor="#1E1B4B"
+                android:layout_marginTop="6dp" />
+
+            <Button
+                android:id="@+id/btnSimpan"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="+ Simpan &amp; Set Alarm"
+                android:backgroundTint="#0F766E"
+                android:textColor="#FFFFFF"
+                android:layout_marginTop="8dp" />
+
+            <Button
+                android:id="@+id/btnTutupForm"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Tutup / Batal"
+                android:backgroundTint="#94A3B8"
+                android:textColor="#FFFFFF"
+                android:layout_marginTop="4dp" />
+        </LinearLayout>
+
+        <!-- Daftar Jadwal -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvJadwal"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:paddingHorizontal="16dp"
+            android:paddingBottom="80dp"
+            android:clipToPadding="false" />
+    </LinearLayout>
+
+    <!-- Tombol Tambah (+) di Pojok Kanan Bawah (Pakai Button standar agar 100% anti-crash) -->
+    <Button
+        android:id="@+id/btnTambahBaru"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_margin="20dp"
+        android:text="+"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#0F766E"
+        android:elevation="6dp" />
+
+</RelativeLayout>
